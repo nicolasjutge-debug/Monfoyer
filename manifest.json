@@ -1,15 +1,14 @@
 {
-  "id": "./",
-  "name": "Grand Livre — Budget",
-  "short_name": "Grand Livre",
-  "description": "Suivi de budget personnel : entrées, sorties, solde et plan d'optimisation.",
+  "id": "/Monfoyer/",
+  "name": "Mon foyer",
+  "short_name": "Mon foyer",
+  "description": "Taxe foncière et suivi d’énergie.",
   "lang": "fr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#F3F5EF",
-  "theme_color": "#1E4B3A",
+  "background_color": "#ffffff",
+  "theme_color": "#1c1cf2",
   "icons": [
     {
       "src": "icon-192.png",
@@ -22,12 +21,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
-    },
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
     },
     {
       "src": "icon-512.png",
